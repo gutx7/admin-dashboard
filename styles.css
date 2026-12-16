@@ -97,6 +97,30 @@ img {
 
 .sidebar {
 	grid-area: 1 / 1 / 3 / 2;
+	background-color: rgb(83, 148, 239);
+	color: white;
+	display: grid;
+	align-items: center;
+}
+
+.dashboard-logo-container , .sidebar-item{
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	margin-left: 22px;
+	cursor: pointer;
+}
+
+.dashboard-logo-container {
+	margin-left: 12px;
+}
+
+.dashboard-icon {
+	width: 80px;
+}
+
+.sidebar-icons {
+	width: 30px;
 }
 
 .main-content {
