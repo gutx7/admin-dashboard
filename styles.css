@@ -6,7 +6,7 @@ body {
 .layout-grid-container {
   display: grid;
   grid-template: 1fr 4fr/ 1fr 4fr;
-  height: 100vh;
+  height: 130vh;
 }
 
 .header {
@@ -132,18 +132,26 @@ img {
 	grid-area: 2 / 2 / 3 / 3;
 	background-color: #f5f5ff;
 	display: grid;
-	grid-template-columns: 2fr 1fr;
-	grid-template-rows: 60px 1fr 60px 1fr;
+	grid-template-columns: 2.2fr 1fr;
+	grid-template-rows: 60px 2fr 60px 1fr;
+	gap: 20px;
+	padding: 0px 20px 20px 20px;
 }
 
 .projects-container {
 	display: grid;
 	grid-template-columns: 1fr 1fr;
 	grid-area: 2 / 1 / 5 / 2;
+	gap: 20px;
+}
+
+.projects-title {
+	align-self: end;
 }
 
 .announcements-title {
 	grid-area: 1 / 2 / 2 / 3;
+	align-self: end;
 }
 
 .announcements-container {
@@ -153,6 +161,7 @@ img {
 
 .trending-title {
 	grid-area: 3 / 2 / 4 / 3;
+	align-self: center;
 }
 
 .trending-container {
