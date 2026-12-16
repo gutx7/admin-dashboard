@@ -14,10 +14,27 @@ body {
 	display: grid;
 }
 
+.search-bar-section-container {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+}
+
 .search-bar-container {
 	display: flex;
+	flex: 1;
 	justify-content: center;
+	margin-left: 3%;
+}
+
+.account-info-container {
+	display: flex;
+	flex: 1;
+	justify-content: flex-end;
 	align-items: center;
+	gap: 5%;
+	margin-right: min(80px);
 }
 
 #search-bar {
@@ -27,6 +44,8 @@ body {
 	height: 35px;
 	border-radius: 18px;
 	padding: 12px;
+	flex: 1;
+	margin-left: 15px;
 }
 
 #search-bar:focus {
@@ -42,22 +61,22 @@ img {
 }
 
 .header-options-container {
-	display: grid;
-	grid-auto-flow: column;
+	display: flex;
 	align-items: center;
-	justify-items: center;
-	gap: clamp(5px , 50% , 600px);
+	justify-content: space-between;
 }
 
 .buttons-container, .profile-container {
-	display: grid;
-	grid-auto-flow: column;
-	gap: 25px;
+	display: flex;
+	gap: 20px;
 }
 
 .profile-container {
-	justify-self: start;
-	margin-left: 10%;
+	margin-left: 3%;
+}
+
+.buttons-container {
+	margin-right: 2%;
 }
 
 .header-button {
