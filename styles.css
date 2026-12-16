@@ -130,4 +130,37 @@ img {
 
 .main-content {
 	grid-area: 2 / 2 / 3 / 3;
+	background-color: #f5f5ff;
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	grid-template-rows: 60px 1fr 60px 1fr;
+}
+
+.projects-container {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-area: 2 / 1 / 5 / 2;
+}
+
+.announcements-title {
+	grid-area: 1 / 2 / 2 / 3;
+}
+
+.announcements-container {
+	grid-area: 2 / 2 / 3 / 3;
+	display: grid;
+}
+
+.trending-title {
+	grid-area: 3 / 2 / 4 / 3;
+}
+
+.trending-container {
+	grid-area: 4 / 2 / 5 / 3;
+	display: grid;
+}
+
+.main-content div{
+	background-color: orange;
+	border: solid 3px black;
 }
