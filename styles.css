@@ -50,10 +50,15 @@ body {
 
 #search-bar:focus {
 	outline: none;
+	box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.199);
 }
 
 img[src="images/linus.jpg"] {
 	border-radius: 50px;
+}
+
+img[src="images/linus.jpg"]:hover , #search-bar:hover{
+	box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.199);
 }
 
 img {
