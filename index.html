@@ -3,15 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="reset.css">
   <link rel="stylesheet" href="styles.css">
   <title>Admin Dashboard</title>
 </head>
 <body>
   <div class="layout-grid-container">
-      <header style="background-color: lightpink;" class="header">header</header>
+      <header class="header">
+        <div class="search-bar-container">
+          <img src="SVGs/magnify.svg" alt="search icon" width="36px">
+          <input type="search" id="search-bar">
+          <img src="SVGs/bell-outline.svg" alt="notifications bell icons" width="31px">
+          <img src="images/linus.jpg" alt="profile picture of linus torvals" width="60px">
+          <p>Linus Torvalds</p>
+        </div>
+        <div class="header-options-container">
+          <img src="images/linus.jpg" alt="profile picture of linus torvals" width="60px">
+          <div>
+            <p>Hi There!</p>
+            <h2>Linus Torvalds (@linus)</h2>
+          </div>
+          <button class="header-button">New</button>
+          <button class="header-button">Upload</button>
+          <button class="header-button">Share</button>
+        </div>
+      </header>
       <aside style="background-color: lightgreen;" class="sidebar">sidebar</aside>
-      <main style="background-color: lightblue;">main content</main>
+      <main style="background-color: lightblue;" class="main-content">main content</main>
   </div>
 </body>
 </html>
