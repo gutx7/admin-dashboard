@@ -12,6 +12,8 @@ body {
 .header {
 	grid-area: 1 / 2 / 2 / 3;
 	display: grid;
+	padding: 20px 0px 20px 0px;
+	gap: 10px;
 }
 
 .search-bar-section-container {
@@ -150,8 +152,8 @@ img {
 	flex-direction: column;
 	padding-top: 20px;
 	padding-left: 20px;
-	gap: 10px;
-	background-color: greenyellow;
+	gap: 20px;
+	background-color: rgba(83, 148, 239, 0.212);
 	border-radius: 15px;
 }
 
@@ -164,13 +166,27 @@ img {
 }
 
 .icons-container {
-	margin-top: 40px;
+	flex: 3;
 	display: flex;
-	justify-content: space-evenly;
+	justify-content: flex-end;
+	gap: 40px;
+	margin-right: 30px;
 }
 
 .cell-icon {
 	width: 35px;
+	cursor: pointer;
+}
+
+.announcement-trending-container {
+	background-color: rgba(83, 148, 239, 0.212);
+	border-radius: 15px;
+	margin-bottom: 20px;
+	padding: 20px;
+}
+
+.announcement-trending-container:hover {
+	box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.27);
 }
 
 .announcements-title {
