@@ -149,6 +149,10 @@ img {
 	align-self: end;
 }
 
+.cell-icon {
+	width: 35px;
+}
+
 .announcements-title {
 	grid-area: 1 / 2 / 2 / 3;
 	align-self: end;
